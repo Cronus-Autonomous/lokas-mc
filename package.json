@@ -1,0 +1,10 @@
+{
+  "name":"lokas-mc-poc",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":"^22.12.0 || >=24"},
+  "scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},
+  "dependencies":{"@mantine/core":"^8.3.0","@mantine/hooks":"^8.3.0","lucide-react":"^0.577.0","react":"^19.0.0","react-dom":"^19.0.0"},
+  "devDependencies":{"vite":"^7.0.0","@vitejs/plugin-react":"^5.0.0","vite-plugin-pwa":"^1.0.0"}
+}
